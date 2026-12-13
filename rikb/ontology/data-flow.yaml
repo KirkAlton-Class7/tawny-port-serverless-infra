@@ -1,0 +1,11 @@
+flows:
+  -
+    id: DATA-001
+    summary: Service client obtains Auth0 M2M token and calls protected Cellar routes through API Gateway.
+  -
+    id: DATA-002
+    summary: "Browser user enters Table route, redirects to Cognito Hosted UI, returns through callback, receives HttpOnly session cookie, and reaches Chalice routes."
+  -
+    id: DATA-003
+    summary: Lambda callback creates session records in DynamoDB keyed by sessionId.
+last_updated: "2026-08-06T19:33:29.698780+00:00"

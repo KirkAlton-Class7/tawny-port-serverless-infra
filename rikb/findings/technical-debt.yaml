@@ -1,0 +1,9 @@
+-
+  id: DEBT-001
+  summary: Generated/local artifacts appear in the working tree inventory.
+  evidence:
+    - EVID-002
+  cost_of_delay: Noisy repository history and possible accidental exposure of environment-specific material.
+  remediation: Audit tracked generated artifacts and align .gitignore with the intended source-of-truth model.
+  priority: 2
+  status: open

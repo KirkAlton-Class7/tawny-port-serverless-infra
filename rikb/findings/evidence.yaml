@@ -1,0 +1,34 @@
+-
+  id: EVID-001
+  type: documentation
+  source:
+    file: README.md
+    heading: Repository overview
+  quote_or_summary: "a serverless AWS infrastructure demo that compares HTTP API and REST API deployments using Cognito Hosted UI, Auth0 M2M authorization, Lambda route handlers, DynamoDB-backed sessions, and shared Tawny Port brand assets."
+  observed_at: "2026-08-06T19:33:29.698780+00:00"
+  confidence: High
+  used_by:
+    - FIND-001
+    - STR-001
+-
+  id: EVID-002
+  type: inventory
+  source:
+    file: repository tree
+    selector: file scan
+  quote_or_summary: 73 files and 14 directories detected outside excluded generated folders.
+  observed_at: "2026-08-06T19:33:29.698780+00:00"
+  confidence: High
+  used_by:
+    - FIND-002
+-
+  id: EVID-004
+  type: documentation
+  source:
+    file: README.md and docs
+    selector: "*.md"
+  quote_or_summary: 16 Markdown files detected.
+  observed_at: "2026-08-06T19:33:29.698780+00:00"
+  confidence: High
+  used_by:
+    - STR-002

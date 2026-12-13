@@ -1,0 +1,4 @@
+-
+  id: ASSUME-001
+  summary: The repository is intentionally runbook-driven and educational rather than fully automated infrastructure as code.
+  confidence: High

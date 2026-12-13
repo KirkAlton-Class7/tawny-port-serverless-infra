@@ -1,0 +1,7 @@
+phases:
+  -
+    name: Immediate
+    focus: Documentation/navigation and repository hygiene
+  -
+    name: Next
+    focus: Validation automation and risk reduction

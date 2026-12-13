@@ -1,0 +1,5 @@
+-
+  id: ASSET-001
+  type: image_or_media
+  count: 19
+  summary: Image or media assets detected in repository inventory.

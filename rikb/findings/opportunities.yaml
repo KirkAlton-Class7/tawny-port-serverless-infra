@@ -1,0 +1,21 @@
+-
+  id: OPP-001
+  summary: Add a validation inventory that separates Auth0 M2M tests from Cognito browser-session tests.
+  evidence:
+    - EVID-001
+  expected_benefit: Improves repeatable validation across the two trust paths.
+  priority: 2
+-
+  id: OPP-002
+  summary: Document whether generated Auth0 authorizer build directories and ZIPs are intentionally excluded or rebuilt on demand.
+  evidence:
+    - EVID-002
+  expected_benefit: Reduces packaging ambiguity and accidental artifact commits.
+  priority: 2
+-
+  id: OPP-003
+  summary: Consider optional IaC or script automation if the project evolves beyond runbook-driven deployment.
+  evidence:
+    - EVID-001
+  expected_benefit: Improves reproducibility while preserving the instructional value of manual runbooks.
+  priority: 3

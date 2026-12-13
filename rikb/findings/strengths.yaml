@@ -1,0 +1,14 @@
+-
+  id: STR-001
+  summary: "Root README clearly explains the route-domain model, identity split, and HTTPS versus REST deployment differences."
+  evidence:
+    - EVID-001
+  impact: Improves onboarding and architectural comprehension.
+  confidence: High
+-
+  id: STR-002
+  summary: Documentation footprint is substantial with 16 Markdown files.
+  evidence:
+    - EVID-004
+  impact: Supports learners and maintainers.
+  confidence: High

@@ -1,0 +1,11 @@
+{
+  "execution_id": "RIKB-LEGACY-RECONCILIATION-20261213T185017Z",
+  "source_commit": "ddf8f65f82a3f02319001b95ad3e04afb5a39d9d",
+  "checks": {
+    "health": 0,
+    "path_portability": 0,
+    "retrieval": 0,
+    "secrets": 0
+  },
+  "notes": "Health includes non-blocking historical YAML lint warnings. The secret scan covered the published knowledge records."
+}

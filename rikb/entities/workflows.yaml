@@ -1,0 +1,15 @@
+-
+  id: WF-001
+  name: HTTPS deployment workflow
+  path: HTTPS/docs/RUNBOOK-CLI.md
+  type: deployment
+-
+  id: WF-002
+  name: REST deployment workflow
+  path: REST/docs/RUNBOOK-CLI.md
+  type: deployment
+-
+  id: WF-003
+  name: Auth0 authorizer packaging workflow
+  path: REST/project-assets/lambda-code/README.md
+  type: packaging

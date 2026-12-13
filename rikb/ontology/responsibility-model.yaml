@@ -1,0 +1,17 @@
+responsibilities:
+  -
+    component: HTTPS Deployment
+    responsibility: HTTP API deployment using built-in JWT authorizer and Cognito browser flow.
+  -
+    component: REST Deployment
+    responsibility: REST API deployment using Lambda TOKEN authorizer and explicit route/method controls.
+  -
+    component: Lambda Route Handlers
+    responsibility: "Python and Node.js handlers for Sommelier, callback, logout, Sipper, Cask, and Barrel route behavior."
+  -
+    component: Auth0 JWT Authorizer
+    responsibility: REST API custom Lambda TOKEN authorizer requiring PyJWT packaging.
+  -
+    component: Shared Brand Assets
+    responsibility: "Shared Cognito Managed Login brand assets, icons, favicons, logos, and brand identity reference."
+last_updated: "2026-08-06T19:33:29.698780+00:00"

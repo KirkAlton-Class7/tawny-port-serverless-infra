@@ -1,0 +1,6 @@
+current: Production-minded learning repository
+next_target: "Add stronger deployment automation, validation inventory, and generated-package hygiene."
+drivers:
+  - documentation
+  - validation
+  - repository hygiene

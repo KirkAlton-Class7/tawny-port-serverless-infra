@@ -1,0 +1,438 @@
+-
+  id: FILE-001
+  path: .DS_Store
+  extension: .DS_Store
+  size_bytes: 14340
+  category: other
+-
+  id: FILE-002
+  path: .gitignore
+  extension: .gitignore
+  size_bytes: 3742
+  category: other
+-
+  id: FILE-003
+  path: HTTPS/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-004
+  path: HTTPS/README.md
+  extension: .md
+  size_bytes: 4792
+  category: documentation
+-
+  id: FILE-005
+  path: HTTPS/docs/RUNBOOK-CLI.md
+  extension: .md
+  size_bytes: 28137
+  category: documentation
+-
+  id: FILE-006
+  path: HTTPS/docs/RUNBOOK-CONSOLE.md
+  extension: .md
+  size_bytes: 43140
+  category: documentation
+-
+  id: FILE-007
+  path: HTTPS/docs/architecture.md
+  extension: .md
+  size_bytes: 6632
+  category: documentation
+-
+  id: FILE-008
+  path: HTTPS/docs/diagrams-temp.md
+  extension: .md
+  size_bytes: 4841
+  category: documentation
+-
+  id: FILE-009
+  path: HTTPS/docs/tawny-port-https-runbook-null.md
+  extension: .md
+  size_bytes: 51635
+  category: documentation
+-
+  id: FILE-010
+  path: HTTPS/env.example
+  extension: .example
+  size_bytes: 1911
+  category: configuration
+-
+  id: FILE-011
+  path: HTTPS/project-assets/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-012
+  path: HTTPS/project-assets/lambda-code/auth-callback.py
+  extension: .py
+  size_bytes: 5470
+  category: source_or_script
+-
+  id: FILE-013
+  path: HTTPS/project-assets/lambda-code/cognito-logout.py
+  extension: .py
+  size_bytes: 2935
+  category: source_or_script
+-
+  id: FILE-014
+  path: HTTPS/project-assets/lambda-code/node-barrel.cjs
+  extension: .cjs
+  size_bytes: 711
+  category: other
+-
+  id: FILE-015
+  path: HTTPS/project-assets/lambda-code/node-sipper.cjs
+  extension: .cjs
+  size_bytes: 2958
+  category: other
+-
+  id: FILE-016
+  path: HTTPS/project-assets/lambda-code/python-cask.py
+  extension: .py
+  size_bytes: 764
+  category: source_or_script
+-
+  id: FILE-017
+  path: HTTPS/project-assets/lambda-code/python-sipper.py
+  extension: .py
+  size_bytes: 2022
+  category: source_or_script
+-
+  id: FILE-018
+  path: HTTPS/project-assets/lambda-code/sommelier.py
+  extension: .py
+  size_bytes: 5056
+  category: source_or_script
+-
+  id: FILE-019
+  path: README.md
+  extension: .md
+  size_bytes: 4419
+  category: documentation
+-
+  id: FILE-020
+  path: REST/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-021
+  path: REST/.gitignore
+  extension: .gitignore
+  size_bytes: 3742
+  category: other
+-
+  id: FILE-022
+  path: REST/README.md
+  extension: .md
+  size_bytes: 5650
+  category: documentation
+-
+  id: FILE-023
+  path: REST/docs/RUNBOOK-CLI.md
+  extension: .md
+  size_bytes: 31615
+  category: documentation
+-
+  id: FILE-024
+  path: REST/docs/RUNBOOK-CONSOLE.md
+  extension: .md
+  size_bytes: 49396
+  category: documentation
+-
+  id: FILE-025
+  path: REST/docs/architecture.md
+  extension: .md
+  size_bytes: 6853
+  category: documentation
+-
+  id: FILE-026
+  path: REST/docs/diagrams-temp.md
+  extension: .md
+  size_bytes: 4850
+  category: documentation
+-
+  id: FILE-027
+  path: REST/docs/tawny-port-rest-runbook-null.md
+  extension: .md
+  size_bytes: 57926
+  category: documentation
+-
+  id: FILE-028
+  path: REST/env.example
+  extension: .example
+  size_bytes: 2184
+  category: configuration
+-
+  id: FILE-029
+  path: REST/project-assets/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-030
+  path: REST/project-assets/lambda-code/.DS_Store
+  extension: .DS_Store
+  size_bytes: 6148
+  category: other
+-
+  id: FILE-031
+  path: REST/project-assets/lambda-code/README.md
+  extension: .md
+  size_bytes: 3008
+  category: documentation
+-
+  id: FILE-032
+  path: REST/project-assets/lambda-code/auth-callback.py
+  extension: .py
+  size_bytes: 6061
+  category: source_or_script
+-
+  id: FILE-033
+  path: REST/project-assets/lambda-code/auth0-jwt-authorizer.py
+  extension: .py
+  size_bytes: 5888
+  category: source_or_script
+-
+  id: FILE-034
+  path: REST/project-assets/lambda-code/cognito-logout.py
+  extension: .py
+  size_bytes: 3067
+  category: source_or_script
+-
+  id: FILE-035
+  path: REST/project-assets/lambda-code/node-barrel.cjs
+  extension: .cjs
+  size_bytes: 711
+  category: other
+-
+  id: FILE-036
+  path: REST/project-assets/lambda-code/node-sipper.cjs
+  extension: .cjs
+  size_bytes: 2966
+  category: other
+-
+  id: FILE-037
+  path: REST/project-assets/lambda-code/python-cask.py
+  extension: .py
+  size_bytes: 764
+  category: source_or_script
+-
+  id: FILE-038
+  path: REST/project-assets/lambda-code/python-sipper.py
+  extension: .py
+  size_bytes: 2183
+  category: source_or_script
+-
+  id: FILE-039
+  path: REST/project-assets/lambda-code/requirements-auth0-jwt-authorizer.txt
+  extension: .txt
+  size_bytes: 14
+  category: other
+-
+  id: FILE-040
+  path: REST/project-assets/lambda-code/sommelier.py
+  extension: .py
+  size_bytes: 5056
+  category: source_or_script
+-
+  id: FILE-041
+  path: notes-null.md
+  extension: .md
+  size_bytes: 23349
+  category: documentation
+-
+  id: FILE-042
+  path: shared/.DS_Store
+  extension: .DS_Store
+  size_bytes: 10244
+  category: other
+-
+  id: FILE-043
+  path: shared/tawny-port-brand/.DS_Store
+  extension: .DS_Store
+  size_bytes: 6148
+  category: other
+-
+  id: FILE-044
+  path: shared/tawny-port-brand/background/imperial-vvop-compressed.png
+  extension: .png
+  size_bytes: 505448
+  category: asset
+-
+  id: FILE-045
+  path: shared/tawny-port-brand/background/imperial-vvop-resized-compressed-1.png
+  extension: .png
+  size_bytes: 458689
+  category: asset
+-
+  id: FILE-046
+  path: shared/tawny-port-brand/background/imperial-vvop-resized-compressed-2.png
+  extension: .png
+  size_bytes: 1045169
+  category: asset
+-
+  id: FILE-047
+  path: shared/tawny-port-brand/background/imperial-vvop-resized.png
+  extension: .png
+  size_bytes: 1856203
+  category: asset
+-
+  id: FILE-048
+  path: shared/tawny-port-brand/background/imperial-vvop.png
+  extension: .png
+  size_bytes: 1983160
+  category: asset
+-
+  id: FILE-049
+  path: shared/tawny-port-brand/brand-identity.md
+  extension: .md
+  size_bytes: 3696
+  category: documentation
+-
+  id: FILE-050
+  path: shared/tawny-port-brand/favicons/android-chrome-192x192-compressed.svg
+  extension: .svg
+  size_bytes: 70812
+  category: asset
+-
+  id: FILE-051
+  path: shared/tawny-port-brand/favicons/android-chrome-192x192.png
+  extension: .png
+  size_bytes: 47398
+  category: asset
+-
+  id: FILE-052
+  path: shared/tawny-port-brand/favicons/android-chrome-192x192.svg
+  extension: .svg
+  size_bytes: 132613
+  category: asset
+-
+  id: FILE-053
+  path: shared/tawny-port-brand/favicons/android-chrome-512x512.png
+  extension: .png
+  size_bytes: 194294
+  category: asset
+-
+  id: FILE-054
+  path: shared/tawny-port-brand/favicons/android-chrome-512x512.svg
+  extension: .svg
+  size_bytes: 214418
+  category: asset
+-
+  id: FILE-055
+  path: shared/tawny-port-brand/favicons/apple-touch-icon.png
+  extension: .png
+  size_bytes: 42749
+  category: asset
+-
+  id: FILE-056
+  path: shared/tawny-port-brand/favicons/apple-touch-icon.svg
+  extension: .svg
+  size_bytes: 221152
+  category: asset
+-
+  id: FILE-057
+  path: shared/tawny-port-brand/favicons/favicon-16x16.png
+  extension: .png
+  size_bytes: 791
+  category: asset
+-
+  id: FILE-058
+  path: shared/tawny-port-brand/favicons/favicon-32x32.png
+  extension: .png
+  size_bytes: 2153
+  category: asset
+-
+  id: FILE-059
+  path: shared/tawny-port-brand/favicons/favicon.ico
+  extension: .ico
+  size_bytes: 15406
+  category: other
+-
+  id: FILE-060
+  path: shared/tawny-port-brand/favicons/site.webmanifest
+  extension: .webmanifest
+  size_bytes: 263
+  category: other
+-
+  id: FILE-061
+  path: shared/tawny-port-brand/icons/tawny-port-icon-1.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-062
+  path: shared/tawny-port-brand/icons/tawny-port-icon-2.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-063
+  path: shared/tawny-port-brand/icons/tawny-port-icon-3.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-064
+  path: shared/tawny-port-brand/icons/tawny-port-icon-4.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-065
+  path: shared/tawny-port-brand/icons/tawny-port-icon-5.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-066
+  path: shared/tawny-port-brand/icons/tawny-port-icon-6.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-067
+  path: shared/tawny-port-brand/icons/tawny-port-icon-7.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-068
+  path: shared/tawny-port-brand/icons/tawny-port-icon-8.ico
+  extension: .ico
+  size_bytes: 410598
+  category: other
+-
+  id: FILE-069
+  path: shared/tawny-port-brand/icons/tawny-port-icon.png
+  extension: .png
+  size_bytes: 1045898
+  category: asset
+-
+  id: FILE-070
+  path: shared/tawny-port-brand/logos/tawny-port-logo-alt-compressed.png
+  extension: .png
+  size_bytes: 486838
+  category: asset
+-
+  id: FILE-071
+  path: shared/tawny-port-brand/logos/tawny-port-logo-alt.png
+  extension: .png
+  size_bytes: 1573156
+  category: asset
+-
+  id: FILE-072
+  path: shared/tawny-port-brand/logos/tawny-port-logo-compressed.png
+  extension: .png
+  size_bytes: 477105
+  category: asset
+-
+  id: FILE-073
+  path: shared/tawny-port-brand/logos/tawny-port-logo.png
+  extension: .png
+  size_bytes: 1871859
+  category: asset

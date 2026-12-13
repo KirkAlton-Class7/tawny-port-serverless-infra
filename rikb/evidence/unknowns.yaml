@@ -1,0 +1,8 @@
+-
+  id: UNK-001
+  summary: "Live Auth0, Cognito, API Gateway, Lambda, and DynamoDB validation was not executed during this RIKB analysis."
+  impact: Runtime behavior should be validated separately.
+-
+  id: UNK-002
+  summary: "Current Auth0 tenant, Cognito app client, callback URL, and cookie-domain configuration are not visible from repository evidence alone."
+  impact: Deployment correctness depends on external identity-provider configuration.

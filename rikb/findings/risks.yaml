@@ -1,0 +1,20 @@
+-
+  id: RISK-001
+  summary: Repository scan found local/generated artifacts that can become source-control or security concerns if tracked.
+  evidence:
+    - EVID-002
+  affected_files:
+    - .DS_Store
+    - HTTPS/.DS_Store
+    - HTTPS/project-assets/.DS_Store
+    - REST/.DS_Store
+    - REST/project-assets/.DS_Store
+    - REST/project-assets/lambda-code/.DS_Store
+    - shared/.DS_Store
+    - shared/tawny-port-brand/.DS_Store
+  severity: Medium
+  likelihood: Medium
+  impact: "State files, tfvars, zips, and platform metadata can expose sensitive values or create noisy diffs."
+  mitigation: "Keep ignore rules current, remove committed generated artifacts when safe, and regenerate packages from source."
+  status: open
+  confidence: Medium

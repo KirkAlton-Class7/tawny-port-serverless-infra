@@ -1,0 +1,13 @@
+execution_model: "Users follow HTTP API or REST API runbooks, configure Cognito/Auth0 identity settings, paste or package Lambda code, validate M2M bearer-token routes and browser session routes, and use shared branding assets for Cognito Managed Login."
+entry_points:
+  - README.md
+  - HTTPS/README.md
+  - REST/README.md
+  - HTTPS/docs/RUNBOOK-CLI.md
+  - REST/docs/RUNBOOK-CLI.md
+  - REST/project-assets/lambda-code/README.md
+validation_commands:
+  - Follow HTTPS/docs/RUNBOOK-CLI.md validation steps
+  - Follow REST/docs/RUNBOOK-CLI.md validation steps
+  - Package REST Auth0 authorizer with python3 -m pip install -r requirements-auth0-jwt-authorizer.txt -t auth0-authorizer-build
+last_updated: "2026-08-06T19:33:29.698780+00:00"

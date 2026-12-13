@@ -1,0 +1,56 @@
+-
+  id: DIR-001
+  path: HTTPS
+  category: repository_area
+-
+  id: DIR-002
+  path: HTTPS/docs
+  category: documentation
+-
+  id: DIR-003
+  path: HTTPS/project-assets
+  category: asset
+-
+  id: DIR-004
+  path: HTTPS/project-assets/lambda-code
+  category: source_or_script
+-
+  id: DIR-005
+  path: REST
+  category: repository_area
+-
+  id: DIR-006
+  path: REST/docs
+  category: documentation
+-
+  id: DIR-007
+  path: REST/project-assets
+  category: asset
+-
+  id: DIR-008
+  path: REST/project-assets/lambda-code
+  category: source_or_script
+-
+  id: DIR-009
+  path: shared
+  category: repository_area
+-
+  id: DIR-010
+  path: shared/tawny-port-brand
+  category: repository_area
+-
+  id: DIR-011
+  path: shared/tawny-port-brand/background
+  category: repository_area
+-
+  id: DIR-012
+  path: shared/tawny-port-brand/favicons
+  category: repository_area
+-
+  id: DIR-013
+  path: shared/tawny-port-brand/icons
+  category: repository_area
+-
+  id: DIR-014
+  path: shared/tawny-port-brand/logos
+  category: repository_area

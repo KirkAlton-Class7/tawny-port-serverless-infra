@@ -1,0 +1,25 @@
+-
+  id: MOD-001
+  path: HTTPS
+  name: HTTPS Deployment
+  type: implementation
+-
+  id: MOD-002
+  path: REST
+  name: REST Deployment
+  type: implementation
+-
+  id: MOD-003
+  path: HTTPS/project-assets/lambda-code and REST/project-assets/lambda-code
+  name: Lambda Route Handlers
+  type: source
+-
+  id: MOD-004
+  path: REST/project-assets/lambda-code/auth0-jwt-authorizer.py
+  name: Auth0 JWT Authorizer
+  type: security_component
+-
+  id: MOD-005
+  path: shared/tawny-port-brand
+  name: Shared Brand Assets
+  type: documentation_asset

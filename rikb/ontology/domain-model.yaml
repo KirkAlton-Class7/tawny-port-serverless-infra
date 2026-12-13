@@ -1,0 +1,17 @@
+domain: "AWS serverless identity, session management, and route-domain authorization"
+actors:
+  - Browser user
+  - Developer/service client
+  - Auth0 tenant
+  - Cognito user
+  - API Gateway
+  - Lambda
+  - DynamoDB
+core_concepts:
+  - Auth0 M2M
+  - Cognito Hosted UI
+  - Lambda TOKEN authorizer
+  - HttpOnly session cookie
+  - DynamoDB session record
+  - Route-domain architecture
+last_updated: "2026-08-06T19:33:29.698780+00:00"

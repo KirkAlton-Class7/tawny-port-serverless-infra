@@ -1,0 +1,18 @@
+dependencies:
+  -
+    id: DEP-001
+    path: REST/project-assets/lambda-code/requirements-auth0-jwt-authorizer.txt
+    type: dependency_manifest
+    summary: "PyJWT[crypto]"
+technology_dependencies:
+  - Python
+  - Markdown Documentation
+cloud_dependencies:
+  - Amazon Cognito
+  - Amazon API Gateway
+  - AWS Lambda
+  - Amazon CloudWatch
+  - Amazon DynamoDB
+  - Amazon EventBridge
+  - AWS IAM
+last_updated: "2026-08-06T19:33:29.698780+00:00"

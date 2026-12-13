@@ -1,0 +1,36 @@
+id: REPO-001
+type: repository
+name: tawny-port-serverless-infra-updated
+purpose: "Demonstrate a split identity architecture where Auth0 protects machine-to-machine Cellar routes, Cognito Hosted UI authenticates browser users, Lambda handles callback/session logic, and DynamoDB stores short-lived sessions."
+audience: "Cloud engineers, security engineers, DevSecOps learners, AWS serverless practitioners, and reviewers studying identity boundaries across API Gateway deployment styles."
+repository_type: Serverless infrastructure learning repository
+execution_model: "Users follow HTTP API or REST API runbooks, configure Cognito/Auth0 identity settings, paste or package Lambda code, validate M2M bearer-token routes and browser session routes, and use shared branding assets for Cognito Managed Login."
+trust_boundary: "Auth0 issues M2M tokens for Cellar routes, Cognito issues browser-user tokens through Hosted UI, Lambda creates server-side sessions, DynamoDB stores session records, and HttpOnly cookies protect browser-facing app routes."
+technology_stack:
+  - Python
+  - Markdown Documentation
+cloud_services:
+  - Amazon Cognito
+  - Amazon API Gateway
+  - AWS Lambda
+  - Amazon CloudWatch
+  - Amazon DynamoDB
+  - Amazon EventBridge
+  - AWS IAM
+languages:
+  - Python
+frameworks:
+  - AWS Lambda
+  - Auth0 JWT
+  - Cognito Hosted UI
+  - PyJWT
+deployment_model: "Documented AWS console/CLI deployment model using API Gateway, Lambda, Cognito Hosted UI, DynamoDB sessions, and Auth0 integration. REST implementation includes a packaged Lambda TOKEN authorizer with PyJWT dependency."
+security_model: "Route domains separate trust models: Cellar uses Auth0 M2M bearer tokens, Table redirects browser users to Cognito Hosted UI, and Chalice validates HttpOnly cookie sessions against DynamoDB."
+cicd_model: GitHub Actions
+maturity: Production-minded learning repository
+portfolio_value: High portfolio value as a practical serverless identity-boundary demonstration that compares HTTP API JWT authorizers and REST API Lambda TOKEN authorizers.
+evidence:
+  - EVID-001
+  - EVID-002
+confidence: High
+last_updated: "2026-08-06T19:33:29.698780+00:00"

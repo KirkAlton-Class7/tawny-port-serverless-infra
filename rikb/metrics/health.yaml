@@ -1,0 +1,11 @@
+id: METRIC-001
+overall_score: 76
+summary: "The repository has strong architectural documentation and clear identity-domain modeling, with improvement opportunities around automation and packaging hygiene."
+dimensions:
+  documentation: 85
+  structure: 75
+  security: 70
+  testing: 60
+  operations: 70
+  maintainability: 75
+last_updated: "2026-08-06T19:33:29.698780+00:00"

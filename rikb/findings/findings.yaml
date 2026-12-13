@@ -1,0 +1,76 @@
+-
+  id: FIND-001
+  dimension: Identity
+  aspect: Purpose clarity
+  status: open
+  observation: "a serverless AWS infrastructure demo that compares HTTP API and REST API deployments using Cognito Hosted UI, Auth0 M2M authorization, Lambda route handlers, DynamoDB-backed sessions, and shared Tawny Port brand assets."
+  evidence:
+    - EVID-001
+  interpretation: "Demonstrate a split identity architecture where Auth0 protects machine-to-machine Cellar routes, Cognito Hosted UI authenticates browser users, Lambda handles callback/session logic, and DynamoDB stores short-lived sessions."
+  impact:
+    maintainability: Positive
+    security: Contextual
+    reliability: Contextual
+    scalability: Contextual
+    onboarding: Positive
+    operations: Contextual
+    portfolio_value: Positive
+  confidence: High
+  severity: Informational
+  priority: 3
+  relates_to:
+    components:
+      - COMP-001
+      - COMP-002
+      - COMP-003
+    files:
+      - README.md
+    risks:
+      []
+    remediation:
+      []
+    reports:
+      - reports/repository-intelligence.md
+    ontology:
+      - ARCH-001
+  created_at: "2026-08-06T19:33:29.698780+00:00"
+  last_updated: "2026-08-06T19:33:29.698780+00:00"
+-
+  id: FIND-002
+  dimension: Structure
+  aspect: Repository topology
+  status: open
+  observation: "Repository contains 73 files, 14 directories, and major areas: HTTPS, REST, shared/tawny-port-brand."
+  evidence:
+    - EVID-002
+  interpretation: The repository is organized as a multi-area learning and implementation workspace rather than a single package.
+  impact:
+    maintainability: Mixed
+    security: Neutral
+    reliability: Neutral
+    scalability: Mixed
+    onboarding: Mixed
+    operations: Neutral
+    portfolio_value: Positive
+  confidence: High
+  severity: Medium
+  priority: 3
+  relates_to:
+    components:
+      - COMP-001
+      - COMP-002
+      - COMP-003
+      - COMP-004
+      - COMP-005
+    files:
+      []
+    risks:
+      []
+    remediation:
+      - REM-001
+    reports:
+      - reports/quality.md
+    ontology:
+      - ARCH-001
+  created_at: "2026-08-06T19:33:29.698780+00:00"
+  last_updated: "2026-08-06T19:33:29.698780+00:00"

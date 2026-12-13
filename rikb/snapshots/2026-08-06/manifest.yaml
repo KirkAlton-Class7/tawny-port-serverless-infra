@@ -1,0 +1,289 @@
+rikb_version: 1.0
+repository:
+  id: REPO-001
+  name: tawny-port-serverless-infra-updated
+  repo_root_anchor: ${runtime:repo_root}
+  remote_url: "https://github.com/KirkAlton-Class7/tawny-port-serverless-infra"
+  branch: main
+  commit: ddf8f65f82a3f02319001b95ad3e04afb5a39d9d
+analysis:
+  execution_id: RIKB-2026-08-06-tawny-port-serverless-infra-updated
+  execution_mode: bootstrap
+  analysis_date: "2026-08-06T19:33:29.698780+00:00"
+  ontology_version: 1.0
+  prompt_version: golden_RIKB
+  agent: Codex
+statistics:
+  entities: 19
+  findings: 2
+  risks: 1
+  remediations: 2
+  evidence_items: 3
+generated_artifacts:
+  -
+    path: README.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: manifest.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: index.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/executive-summary.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/repository-intelligence.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/architecture.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/security.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/quality.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/engineering-roadmap.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/portfolio-assessment.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/maturity-assessment.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: reports/engineering-dashboard.md
+    type: markdown
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/repository.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/components.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/services.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/technologies.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/cloud-services.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/dependencies.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/workflows.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/resources.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: entities/trust-boundaries.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/architecture.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/domain-model.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/execution-model.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/data-flow.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/control-flow.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/dependency-model.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/responsibility-model.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: ontology/repository-taxonomy.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: findings/findings.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: findings/risks.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: findings/strengths.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: findings/technical-debt.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: findings/opportunities.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: findings/evidence.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: remediation/backlog.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: remediation/roadmap.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: remediation/quick-wins.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: remediation/implementation-phases.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: remediation/maturity-progression.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: remediation/success-criteria.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: remediation/next-actions.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: inventory/directories.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: inventory/files.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: inventory/modules.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: inventory/packages.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: inventory/environments.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: inventory/assets.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: graphs/dependency-graph.json
+    type: json
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: graphs/component-graph.json
+    type: json
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: graphs/ownership-graph.json
+    type: json
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: graphs/workflow-graph.json
+    type: json
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: graphs/trust-graph.json
+    type: json
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: graphs/architecture-graph.json
+    type: json
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: metrics/health.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: metrics/scorecard.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: metrics/maturity.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: metrics/technical-debt.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: metrics/trends.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: metrics/history.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: evidence/observations.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: evidence/citations.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: evidence/assumptions.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: evidence/unknowns.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+  -
+    path: evidence/confidence.yaml
+    type: yaml
+    last_updated: "2026-08-06T19:33:29.698780+00:00"
+analysis_history:
+  -
+    execution_id: RIKB-2026-08-06-tawny-port-serverless-infra-updated
+    date: "2026-08-06T19:33:29.698780+00:00"
+    commit: ddf8f65f82a3f02319001b95ad3e04afb5a39d9d
+    summary: bootstrap RIKB analysis generated from golden_RIKB methodology.
+last_updated: "2026-08-06T19:33:29.698780+00:00"

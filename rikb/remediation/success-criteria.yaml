@@ -1,0 +1,8 @@
+-
+  id: SC-001
+  criterion: RIKB artifacts exist and validate.
+  status: met
+-
+  id: SC-002
+  criterion: Key risks and next actions are documented.
+  status: met

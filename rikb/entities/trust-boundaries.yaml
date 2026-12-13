@@ -1,0 +1,18 @@
+-
+  id: TRUST-001
+  name: Auth0 M2M boundary
+  description: Auth0 bearer tokens authorize developer or service-client access to Cellar routes.
+  evidence:
+    - EVID-001
+-
+  id: TRUST-002
+  name: Cognito browser identity boundary
+  description: Cognito Hosted UI authenticates browser users before callback/session creation.
+  evidence:
+    - EVID-001
+-
+  id: TRUST-003
+  name: Server-side session boundary
+  description: DynamoDB session records and HttpOnly cookies separate browser-facing app state from raw Cognito tokens.
+  evidence:
+    - EVID-001

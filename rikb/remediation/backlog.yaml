@@ -1,0 +1,40 @@
+-
+  id: REM-002
+  finding_id: FIND-003
+  objective: Reduce generated artifact and state-file risk.
+  implementation_strategy: "Review whether Terraform state, plan files, zips, and .DS_Store files are tracked; remove from version control only after confirming they are not intentionally retained."
+  estimated_effort: Medium
+  dependencies:
+    []
+  risk_of_change: Medium
+  expected_benefit: Cleaner repository and lower exposure risk.
+  validation_steps:
+    - Run git status --ignored and git ls-files for generated artifact patterns.
+    - Confirm deployment can rebuild packages and plans from source.
+  success_criteria: Generated and environment-specific artifacts are excluded or intentionally documented.
+  follow_up_opportunities:
+    - Add validation script for tracked generated files.
+  status: proposed
+  priority: 2
+  created_at: "2026-08-06T19:33:29.698780+00:00"
+  last_updated: "2026-08-06T19:33:29.698780+00:00"
+-
+  id: REM-001
+  finding_id: FIND-002
+  objective: Keep repository navigation clear as the project grows.
+  implementation_strategy: "Maintain root-level navigation and ensure each major area has clear README, runbook, validation, and teardown entry points."
+  estimated_effort: Low
+  dependencies:
+    []
+  risk_of_change: Low
+  expected_benefit: Improved onboarding and maintainability.
+  validation_steps:
+    - Verify root README links resolve.
+    - Verify each major area documents setup and teardown.
+  success_criteria: A new reader can choose the correct implementation path within five minutes.
+  follow_up_opportunities:
+    - Add a documentation map if additional implementations are added.
+  status: proposed
+  priority: 3
+  created_at: "2026-08-06T19:33:29.698780+00:00"
+  last_updated: "2026-08-06T19:33:29.698780+00:00"

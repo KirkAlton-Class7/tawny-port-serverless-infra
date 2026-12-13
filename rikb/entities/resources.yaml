@@ -1,0 +1,42 @@
+-
+  id: RES-001
+  name: Amazon Cognito
+  provider: AWS
+  source: Detected in Terraform/docs
+  service_id: CLOUD-001
+-
+  id: RES-002
+  name: Amazon API Gateway
+  provider: AWS
+  source: Detected in Terraform/docs
+  service_id: CLOUD-002
+-
+  id: RES-003
+  name: AWS Lambda
+  provider: AWS
+  source: Detected in Terraform/docs
+  service_id: CLOUD-003
+-
+  id: RES-004
+  name: Amazon CloudWatch
+  provider: AWS
+  source: Detected in Terraform/docs
+  service_id: CLOUD-004
+-
+  id: RES-005
+  name: Amazon DynamoDB
+  provider: AWS
+  source: Detected in Terraform/docs
+  service_id: CLOUD-005
+-
+  id: RES-006
+  name: Amazon EventBridge
+  provider: AWS
+  source: Detected in Terraform/docs
+  service_id: CLOUD-006
+-
+  id: RES-007
+  name: AWS IAM
+  provider: AWS
+  source: Detected in Terraform/docs
+  service_id: CLOUD-009

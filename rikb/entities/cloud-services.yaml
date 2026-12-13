@@ -1,0 +1,28 @@
+-
+  id: CLOUD-001
+  name: Amazon Cognito
+  evidence: Detected in repository documentation or infrastructure code
+-
+  id: CLOUD-002
+  name: Amazon API Gateway
+  evidence: Detected in repository documentation or infrastructure code
+-
+  id: CLOUD-003
+  name: AWS Lambda
+  evidence: Detected in repository documentation or infrastructure code
+-
+  id: CLOUD-004
+  name: Amazon CloudWatch
+  evidence: Detected in repository documentation or infrastructure code
+-
+  id: CLOUD-005
+  name: Amazon DynamoDB
+  evidence: Detected in repository documentation or infrastructure code
+-
+  id: CLOUD-006
+  name: Amazon EventBridge
+  evidence: Detected in repository documentation or infrastructure code
+-
+  id: CLOUD-009
+  name: AWS IAM
+  evidence: Detected in repository documentation or infrastructure code

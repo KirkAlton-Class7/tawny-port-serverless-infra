@@ -1,0 +1,8 @@
+flows:
+  -
+    id: CTRL-001
+    summary: HTTP API deployment uses built-in JWT authorization for Auth0-protected routes.
+  -
+    id: CTRL-002
+    summary: REST API deployment uses a custom Lambda TOKEN authorizer for Auth0 JWT validation.
+last_updated: "2026-08-06T19:33:29.698780+00:00"

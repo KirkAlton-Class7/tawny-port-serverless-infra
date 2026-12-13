@@ -1,0 +1,7 @@
+overall: High for structure and documentation; Medium for runtime behavior without executing deployments.
+by_area:
+  inventory: High
+  architecture: High
+  security: Medium
+  runtime_behavior: Medium
+  maturity: Medium

@@ -1,0 +1,251 @@
+{
+  "nodes": [
+    {
+      "id": "COMP-001",
+      "label": "HTTPS Deployment",
+      "type": "component"
+    },
+    {
+      "id": "COMP-002",
+      "label": "REST Deployment",
+      "type": "component"
+    },
+    {
+      "id": "COMP-003",
+      "label": "Lambda Route Handlers",
+      "type": "component"
+    },
+    {
+      "id": "COMP-004",
+      "label": "Auth0 JWT Authorizer",
+      "type": "component"
+    },
+    {
+      "id": "COMP-005",
+      "label": "Shared Brand Assets",
+      "type": "component"
+    },
+    {
+      "id": "TECH-001",
+      "label": "Python",
+      "type": "technology"
+    },
+    {
+      "id": "TECH-004",
+      "label": "Markdown Documentation",
+      "type": "technology"
+    },
+    {
+      "id": "CLOUD-001",
+      "label": "Amazon Cognito",
+      "type": "cloud_service"
+    },
+    {
+      "id": "CLOUD-002",
+      "label": "Amazon API Gateway",
+      "type": "cloud_service"
+    },
+    {
+      "id": "CLOUD-003",
+      "label": "AWS Lambda",
+      "type": "cloud_service"
+    },
+    {
+      "id": "CLOUD-004",
+      "label": "Amazon CloudWatch",
+      "type": "cloud_service"
+    },
+    {
+      "id": "CLOUD-005",
+      "label": "Amazon DynamoDB",
+      "type": "cloud_service"
+    },
+    {
+      "id": "CLOUD-006",
+      "label": "Amazon EventBridge",
+      "type": "cloud_service"
+    },
+    {
+      "id": "CLOUD-009",
+      "label": "AWS IAM",
+      "type": "cloud_service"
+    }
+  ],
+  "edges": [
+    {
+      "source": "COMP-001",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-001",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-002",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-002",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-003",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-003",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-004",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-004",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-005",
+      "target": "TECH-001",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-005",
+      "target": "TECH-004",
+      "relationship": "uses"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-001",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-002",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-003",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-004",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-001",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-002",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-003",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-004",
+      "relationship": "integrates_with"
+    },
+    {
+      "source": "COMP-005",
+      "target": "CLOUD-005",
+      "relationship": "integrates_with"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+-
+  id: COMP-001
+  name: HTTPS Deployment
+  path: HTTPS
+  type: implementation
+  summary: HTTP API deployment using built-in JWT authorizer and Cognito browser flow.
+-
+  id: COMP-002
+  name: REST Deployment
+  path: REST
+  type: implementation
+  summary: REST API deployment using Lambda TOKEN authorizer and explicit route/method controls.
+-
+  id: COMP-003
+  name: Lambda Route Handlers
+  path: HTTPS/project-assets/lambda-code and REST/project-assets/lambda-code
+  type: source
+  summary: "Python and Node.js handlers for Sommelier, callback, logout, Sipper, Cask, and Barrel route behavior."
+-
+  id: COMP-004
+  name: Auth0 JWT Authorizer
+  path: REST/project-assets/lambda-code/auth0-jwt-authorizer.py
+  type: security_component
+  summary: REST API custom Lambda TOKEN authorizer requiring PyJWT packaging.
+-
+  id: COMP-005
+  name: Shared Brand Assets
+  path: shared/tawny-port-brand
+  type: documentation_asset
+  summary: "Shared Cognito Managed Login brand assets, icons, favicons, logos, and brand identity reference."

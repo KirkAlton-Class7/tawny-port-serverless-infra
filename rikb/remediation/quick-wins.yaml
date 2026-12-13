@@ -1,0 +1,4 @@
+-
+  id: QW-001
+  summary: Verify generated/local artifacts are ignored or intentionally tracked.
+  remediation_id: REM-002

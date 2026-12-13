@@ -1,0 +1,15 @@
+{
+  "execution_id": "RIKB-LEGACY-RECONCILIATION-20261213T185017Z",
+  "when_utc": "2026-12-13T18:50:17Z",
+  "source_commit": "ddf8f65f82a3f02319001b95ad3e04afb5a39d9d",
+  "historical_files_reviewed": 67,
+  "original_history_manifest": "snapshots/2026-08-06/manifest.yaml",
+  "managed_file_hashes_verified": 106,
+  "original_file_sha256_for_sanitized_copies": {
+    "manifest.yaml": "9eb7c7813efd65dd4cc394aec8bd8be65733220c55f3f9425ad1e784a492d182",
+    "snapshots/2026-08-06/manifest.yaml": "9eb7c7813efd65dd4cc394aec8bd8be65733220c55f3f9425ad1e784a492d182"
+  },
+  "changes": "Portable root anchors; detailed local state and variable file names are represented by their historical inventory IDs where present.",
+  "private_source_path_count": 0,
+  "runtime_reverified": false
+}

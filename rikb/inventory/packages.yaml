@@ -1,0 +1,5 @@
+-
+  id: DEP-001
+  path: REST/project-assets/lambda-code/requirements-auth0-jwt-authorizer.txt
+  type: dependency_manifest
+  summary: "PyJWT[crypto]"

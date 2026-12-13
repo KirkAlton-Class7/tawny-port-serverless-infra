@@ -1,0 +1,12 @@
+-
+  id: NEXT-001
+  action: "Create a validation inventory that covers Auth0 Cellar, Cognito Table, Chalice session, and logout paths."
+  priority: 1
+-
+  id: NEXT-002
+  action: Review packaging guidance for the REST Auth0 authorizer and ensure generated build artifacts are ignored or clearly documented.
+  priority: 2
+-
+  id: NEXT-003
+  action: Keep HTTPS and REST runbooks synchronized where route-domain behavior is shared.
+  priority: 3

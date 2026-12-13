@@ -1,0 +1,25 @@
+-
+  id: SVC-001
+  name: HTTPS Deployment
+  component_id: COMP-001
+  summary: HTTP API deployment using built-in JWT authorizer and Cognito browser flow.
+-
+  id: SVC-002
+  name: REST Deployment
+  component_id: COMP-002
+  summary: REST API deployment using Lambda TOKEN authorizer and explicit route/method controls.
+-
+  id: SVC-003
+  name: Lambda Route Handlers
+  component_id: COMP-003
+  summary: "Python and Node.js handlers for Sommelier, callback, logout, Sipper, Cask, and Barrel route behavior."
+-
+  id: SVC-004
+  name: Auth0 JWT Authorizer
+  component_id: COMP-004
+  summary: REST API custom Lambda TOKEN authorizer requiring PyJWT packaging.
+-
+  id: SVC-005
+  name: Shared Brand Assets
+  component_id: COMP-005
+  summary: "Shared Cognito Managed Login brand assets, icons, favicons, logos, and brand identity reference."

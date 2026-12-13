@@ -1,0 +1,15 @@
+items:
+  -
+    id: ARCH-001
+    name: Tawny Port Split Identity Serverless Architecture
+    description: The repository is organized into parallel HTTPS and REST deployments with shared Lambda route logic and brand assets. The architecture separates Auth0 M2M Cellar access from Cognito browser login and DynamoDB-backed Chalice sessions.
+    evidence:
+      - EVID-001
+      - EVID-002
+  -
+    id: ARCH-002
+    name: Cloud deployment architecture
+    description: "Documented AWS console/CLI deployment model using API Gateway, Lambda, Cognito Hosted UI, DynamoDB sessions, and Auth0 integration. REST implementation includes a packaged Lambda TOKEN authorizer with PyJWT dependency."
+    evidence:
+      - EVID-001
+last_updated: "2026-08-06T19:33:29.698780+00:00"

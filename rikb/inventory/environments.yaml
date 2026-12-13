@@ -1,0 +1,8 @@
+-
+  id: ENV-001
+  name: local development
+  evidence: "README, env examples, helper scripts"
+-
+  id: ENV-002
+  name: AWS account deployment
+  evidence: Terraform or deployment runbooks

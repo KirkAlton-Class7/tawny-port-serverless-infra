@@ -1,0 +1,16 @@
+major_areas:
+  - HTTPS
+  - REST
+  - shared/tawny-port-brand
+directory_categories:
+  repository_area: 8
+  documentation: 2
+  asset: 2
+  source_or_script: 2
+file_categories:
+  other: 25
+  documentation: 16
+  configuration: 2
+  source_or_script: 11
+  asset: 19
+last_updated: "2026-08-06T19:33:29.698780+00:00"

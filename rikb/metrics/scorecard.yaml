@@ -1,0 +1,9 @@
+scorecards:
+  -
+    name: Repository Intelligence Scorecard
+    score: 76
+    confidence: Medium
+    evidence:
+      - EVID-001
+      - EVID-002
+last_updated: "2026-08-06T19:33:29.698780+00:00"
