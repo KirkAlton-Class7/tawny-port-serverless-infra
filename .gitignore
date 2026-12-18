@@ -145,3 +145,6 @@ RIKB/
 
 # Share the reviewed repository knowledge base.
 !/rikb/
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
